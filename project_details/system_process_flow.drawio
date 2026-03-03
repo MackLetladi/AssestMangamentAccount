@@ -1,0 +1,577 @@
+<mxfile host="app.diagrams.net" modified="2026-02-27" agent="Cascade" version="24.0.0" type="device">
+  <diagram id="system-flow-v2" name="System Process Flow v2 — 3 Stock Categories">
+    <mxGraphModel dx="4000" dy="3600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4000" pageHeight="3600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- TITLE -->
+        <mxCell id="title" value="Stock Management System — Process Flow v2 (Sales / Production / Internal)" style="text;html=1;fontSize=22;fontStyle=1;align=center;fillColor=none;strokeColor=none;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="250" y="10" width="900" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- LEGEND -->
+        <mxCell id="legbox" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="60" width="280" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="legt" value="&lt;b&gt;LEGEND&lt;/b&gt;" style="text;html=1;fontSize=13;align=center;fillColor=none;strokeColor=none;fontColor=#333;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="65" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ll1" value="" style="rounded=1;fillColor=#2196F3;strokeColor=#1565C0;" vertex="1" parent="1">
+          <mxGeometry x="1115" y="92" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ll1t" value="Master Data Setup" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="90" width="130" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ll2" value="" style="rounded=1;fillColor=#FF9800;strokeColor=#E65100;" vertex="1" parent="1">
+          <mxGeometry x="1115" y="114" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ll2t" value="Purchasing &amp; Stock In" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="112" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ll3" value="" style="rounded=1;fillColor=#F44336;strokeColor=#C62828;" vertex="1" parent="1">
+          <mxGeometry x="1115" y="136" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ll3t" value="Sales Flow (SALES items)" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="134" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ll4" value="" style="rounded=1;fillColor=#795548;strokeColor=#4E342E;" vertex="1" parent="1">
+          <mxGeometry x="1115" y="158" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ll4t" value="Production (PRODUCTION items)" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="156" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ll5" value="" style="rounded=1;fillColor=#00695C;strokeColor=#004D40;" vertex="1" parent="1">
+          <mxGeometry x="1115" y="180" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ll5t" value="Internal Use (INTERNAL items)" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="178" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ll6" value="" style="rounded=1;fillColor=#9C27B0;strokeColor=#6A1B9A;" vertex="1" parent="1">
+          <mxGeometry x="1115" y="202" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ll6t" value="Financial &amp; Returns" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="200" width="130" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ll7" value="" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;fillColor=#C8E6C9;strokeColor=#2E7D32;size=5;" vertex="1" parent="1">
+          <mxGeometry x="1115" y="224" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ll7t" value="Stock Level Impact" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="222" width="130" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ll8" value="" style="shape=cylinder3;size=5;fillColor=#4CAF50;strokeColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="1115" y="244" width="20" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ll8t" value="Stock Database" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="244" width="120" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PHASE 1: MASTER DATA SETUP (Blue)              -->
+        <!-- ============================================== -->
+        <mxCell id="lane1" value="PHASE 1: MASTER DATA &amp; PRODUCT INHERITANCE" style="shape=mxgraph.flowchart.annotation_1;align=left;labelPosition=right;fontSize=13;fontStyle=1;fontColor=#1565C0;fillColor=none;strokeColor=#1565C0;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="60" width="30" height="280" as="geometry" />
+        </mxCell>
+
+        <mxCell id="start" value="" style="ellipse;fillColor=#1565C0;strokeColor=#0D47A1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="65" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p1a" value="&lt;b&gt;Set Up Employees,&lt;br&gt;Customers, Suppliers,&lt;br&gt;Addresses&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2196F3;fontColor=#FFF;strokeColor=#1565C0;fontSize=12;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="200" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p1b" value="&lt;b&gt;Set Up Product Catalogue&lt;/b&gt;&lt;br&gt;tblProduct (base) with&lt;br&gt;&lt;b&gt;Product_type&lt;/b&gt; discriminator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2196F3;fontColor=#FFF;strokeColor=#1565C0;fontSize=12;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="120" width="230" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- 3 child boxes for inheritance -->
+        <mxCell id="p1c_sales" value="&lt;b&gt;tblItem_Sales&lt;/b&gt;&lt;br&gt;Selling price, discount,&lt;br&gt;margin, quotability" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00695C;fontColor=#FFF;strokeColor=#004D40;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="230" width="180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c_prod" value="&lt;b&gt;tblItem_Production&lt;/b&gt;&lt;br&gt;Yield, batch size,&lt;br&gt;time, instructions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00695C;fontColor=#FFF;strokeColor=#004D40;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="230" width="180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c_int" value="&lt;b&gt;tblItem_Internal&lt;/b&gt;&lt;br&gt;Department, budget,&lt;br&gt;consumption type" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00695C;fontColor=#FFF;strokeColor=#004D40;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="230" width="180" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p1d" value="&lt;b&gt;Tax Rates, Warehouses,&lt;br&gt;Doc Sequence&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2196F3;fontColor=#FFF;strokeColor=#1565C0;fontSize=12;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="120" width="200" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Start arrows -->
+        <mxCell id="es1" edge="1" source="start" target="p1a" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2" edge="1" source="start" target="p1b" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es3" edge="1" source="start" target="p1d" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Product → children -->
+        <mxCell id="es4" edge="1" source="p1b" target="p1c_sales" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2;endArrow=block;endFill=0;endSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es5" edge="1" source="p1b" target="p1c_prod" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2;endArrow=block;endFill=0;endSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es6" edge="1" source="p1b" target="p1c_int" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2;endArrow=block;endFill=0;endSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Merge -->
+        <mxCell id="p1merge" value="Master Data Ready" style="rhombus;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontSize=11;fontStyle=1;fontColor=#1565C0;" vertex="1" parent="1">
+          <mxGeometry x="460" y="330" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="em1" edge="1" source="p1a" target="p1merge" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1.5;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em2" edge="1" source="p1c_prod" target="p1merge" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1.5;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em3" edge="1" source="p1d" target="p1merge" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1.5;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PHASE 2: PURCHASING & STOCK IN (Orange)        -->
+        <!-- ============================================== -->
+        <mxCell id="lane2" value="PHASE 2: PURCHASING &amp; STOCK IN (All Product Types)" style="shape=mxgraph.flowchart.annotation_1;align=left;labelPosition=right;fontSize=13;fontStyle=1;fontColor=#E65100;fillColor=none;strokeColor=#E65100;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="410" width="30" height="330" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p2a" value="&lt;b&gt;1. Stock Check&lt;/b&gt;&lt;br&gt;Review levels for ALL product types.&lt;br&gt;Identify items below reorder level." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;fontColor=#FFF;strokeColor=#E65100;fontSize=12;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="420" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p2b" value="&lt;b&gt;2. Create Purchase Order&lt;/b&gt;&lt;br&gt;Select supplier, add lines (any product type).&lt;br&gt;Auto-generate PO number." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;fontColor=#FFF;strokeColor=#E65100;fontSize=12;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="520" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p2c" value="&lt;b&gt;3. Send PO to Supplier&lt;/b&gt;&lt;br&gt;Status: Draft → Sent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFB74D;fontColor=#000;strokeColor=#E65100;fontSize=12;arcSize=20;" vertex="1" parent="1">
+          <mxGeometry x="460" y="620" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p2d" value="&lt;b&gt;4. Receive Goods (GRN)&lt;/b&gt;&lt;br&gt;Record received vs rejected per line.&lt;br&gt;Auto-generate GRN number." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;fontColor=#FFF;strokeColor=#E65100;fontSize=12;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="700" width="260" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Stock DB -->
+        <mxCell id="stockdb" value="&lt;b&gt;STOCK&lt;/b&gt;&lt;br&gt;All product types&lt;br&gt;Qty on hand / reserved&lt;br&gt;/ available" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="560" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="stockmov" value="&lt;b&gt;Stock Movement Log&lt;/b&gt;&lt;br&gt;RECEIPT / DISPATCH / RETURN&lt;br&gt;PRODUCTION_IN / PRODUCTION_OUT&lt;br&gt;INTERNAL_ISSUE / ADJUSTMENT" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.12;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=10;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="990" y="560" width="220" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 2 arrows -->
+        <mxCell id="ep1" edge="1" source="p1merge" target="p2a" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep2" edge="1" source="p2a" target="p2b" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep3" edge="1" source="p2b" target="p2c" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep4" edge="1" source="p2c" target="p2d" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep5" edge="1" source="p2d" target="stockdb" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=2.5;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep5l" value="Stock IN&lt;br&gt;RECEIPT (+qty)" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#2E7D32;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="ep5">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ep6" edge="1" source="stockdb" target="stockmov" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1.5;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep6l" value="logged" style="edgeLabel;html=1;fontSize=10;fontColor=#2E7D32;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="ep6">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- 3 PARALLEL FLOWS SPLIT                         -->
+        <!-- ============================================== -->
+        <mxCell id="split" value="Stock available → 3 parallel flows by Product_type" style="text;html=1;fontSize=12;fontStyle=3;align=center;fillColor=#E8EAF6;strokeColor=#3F51B5;rounded=1;fontColor=#1A237E;" vertex="1" parent="1">
+          <mxGeometry x="310" y="810" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="esp" edge="1" source="p2d" target="split" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#888;strokeWidth=1.5;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PHASE 3A: SALES FLOW (Red) — Left column       -->
+        <!-- ============================================== -->
+        <mxCell id="lane3" value="PHASE 3A: SALES (SALES items only)" style="shape=mxgraph.flowchart.annotation_1;align=left;labelPosition=right;fontSize=13;fontStyle=1;fontColor=#C62828;fillColor=none;strokeColor=#C62828;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="870" width="30" height="780" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s_start" value="Customer&lt;br&gt;Enquiry" style="shape=mxgraph.flowchart.start_2;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=11;fontStyle=1;fontColor=#C62828;" vertex="1" parent="1">
+          <mxGeometry x="140" y="880" width="110" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="&lt;b&gt;Create Quotation&lt;/b&gt;&lt;br&gt;Select customer, add SALES&lt;br&gt;product lines with qty, price,&lt;br&gt;discount, tax. Set expiry." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="955" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s_dec1" value="Accepted?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=11;fontStyle=1;fontColor=#C62828;" vertex="1" parent="1">
+          <mxGeometry x="145" y="1060" width="100" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="s_rej" value="Rejected/Expired" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=10;fontColor=#C62828;" vertex="1" parent="1">
+          <mxGeometry x="10" y="1068" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="&lt;b&gt;Create Order&lt;/b&gt;&lt;br&gt;Convert quote → order.&lt;br&gt;Stock is RESERVED." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1140" width="190" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s_stock1" value="RESERVED&lt;br&gt;(−available)" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=10;fontStyle=1;fontColor=#2E7D32;size=12;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1148" width="100" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="&lt;b&gt;Create Delivery&lt;/b&gt;&lt;br&gt;Pick address, add lines.&lt;br&gt;Stock is DISPATCHED." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1230" width="190" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s_stock2" value="DISPATCHED&lt;br&gt;(−on hand)" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=10;fontStyle=1;fontColor=#2E7D32;size=12;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1238" width="100" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="s_dec2" value="Fully&lt;br&gt;Delivered?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=11;fontStyle=1;fontColor=#C62828;" vertex="1" parent="1">
+          <mxGeometry x="145" y="1320" width="100" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="s_part" value="Partial → loop" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=10;fontColor=#C62828;" vertex="1" parent="1">
+          <mxGeometry x="15" y="1328" width="100" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="&lt;b&gt;Create Invoice&lt;/b&gt;&lt;br&gt;Link to delivery. Auto-calc&lt;br&gt;VAT, total, due date." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1400" width="190" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="&lt;b&gt;Record Payment&lt;/b&gt;&lt;br&gt;EFT/Cash/Card/Cheque.&lt;br&gt;Update balance." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#FFF;strokeColor=#6A1B9A;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1490" width="190" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="s_done" value="&lt;b&gt;SALE COMPLETE&lt;/b&gt;" style="shape=doubleRectangle;whiteSpace=wrap;html=1;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=12;fontStyle=1;rounded=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="115" y="1580" width="160" height="40" as="geometry" />
+        </mxCell>
+        <!-- Returns side -->
+        <mxCell id="s_ret" value="&lt;b&gt;Return &amp; Credit Note&lt;/b&gt;&lt;br&gt;Stock IN (RETURN)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#FFF;strokeColor=#6A1B9A;fontSize=10;arcSize=20;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1490" width="160" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Sales arrows -->
+        <mxCell id="ess" edge="1" source="split" target="s_start" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="essl" value="SALES" style="edgeLabel;html=1;fontSize=11;fontStyle=1;fontColor=#C62828;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="ess">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="es7" edge="1" source="s_start" target="s1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es8" edge="1" source="s1" target="s_dec1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es9" edge="1" source="s_dec1" target="s_rej" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=1;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es9l" value="No" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#C62828;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="es9">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="es10" edge="1" source="s_dec1" target="s2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es10l" value="Yes" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#2E7D32;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="es10">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="es11" edge="1" source="s2" target="s_stock1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1.5;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es12" edge="1" source="s2" target="s3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es13" edge="1" source="s3" target="s_stock2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1.5;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es14" edge="1" source="s3" target="s_dec2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es15" edge="1" source="s_dec2" target="s_part" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=1;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es15l" value="No" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#C62828;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="es15">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="es16" edge="1" source="s_dec2" target="s4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es16l" value="Yes" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#2E7D32;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="es16">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="es17" edge="1" source="s4" target="s5" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6A1B9A;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es18" edge="1" source="s5" target="s_done" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es19" edge="1" source="s4" target="s_ret" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6A1B9A;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PHASE 3B: PRODUCTION FLOW (Brown) — Middle     -->
+        <!-- ============================================== -->
+        <mxCell id="lane4" value="PHASE 3B: PRODUCTION (PRODUCTION items)" style="shape=mxgraph.flowchart.annotation_1;align=left;labelPosition=right;fontSize=13;fontStyle=1;fontColor=#4E342E;fillColor=none;strokeColor=#795548;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="490" y="870" width="30" height="780" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr_start" value="Production&lt;br&gt;Needed" style="shape=mxgraph.flowchart.start_2;whiteSpace=wrap;html=1;fillColor=#D7CCC8;strokeColor=#4E342E;fontSize=11;fontStyle=1;fontColor=#4E342E;" vertex="1" parent="1">
+          <mxGeometry x="590" y="880" width="110" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr1" value="&lt;b&gt;Define BOM (Recipe)&lt;/b&gt;&lt;br&gt;Link production item to its&lt;br&gt;component products (raw materials)&lt;br&gt;with quantities and waste factors." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#795548;fontColor=#FFF;strokeColor=#4E342E;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="955" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr2" value="&lt;b&gt;Create Production Order&lt;/b&gt;&lt;br&gt;Select production item, set qty.&lt;br&gt;Auto-populate materials from BOM.&lt;br&gt;Auto-generate PRD number." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#795548;fontColor=#FFF;strokeColor=#4E342E;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="1070" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr3" value="&lt;b&gt;Start Production&lt;/b&gt;&lt;br&gt;Status: Planned → In Progress" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A1887F;fontColor=#FFF;strokeColor=#4E342E;fontSize=11;arcSize=20;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1180" width="190" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr_stock_out" value="Raw Materials&lt;br&gt;OUT&lt;br&gt;(PRODUCTION_OUT)" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=10;fontStyle=1;fontColor=#2E7D32;size=12;" vertex="1" parent="1">
+          <mxGeometry x="770" y="1080" width="130" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr4" value="&lt;b&gt;Complete Production&lt;/b&gt;&lt;br&gt;Record qty produced.&lt;br&gt;Status: In Progress → Completed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#795548;fontColor=#FFF;strokeColor=#4E342E;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="1260" width="230" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr_stock_in" value="Finished Goods&lt;br&gt;IN&lt;br&gt;(PRODUCTION_IN)" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=10;fontStyle=1;fontColor=#2E7D32;size=12;" vertex="1" parent="1">
+          <mxGeometry x="770" y="1268" width="130" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr_done" value="&lt;b&gt;PRODUCTION&lt;br&gt;COMPLETE&lt;/b&gt;" style="shape=doubleRectangle;whiteSpace=wrap;html=1;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=12;fontStyle=1;rounded=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="575" y="1360" width="160" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pr_note" value="&lt;i&gt;Produced items (if SALES type)&lt;br&gt;can now enter the Sales Flow →&lt;/i&gt;" style="text;html=1;fontSize=11;fontColor=#4E342E;align=center;" vertex="1" parent="1">
+          <mxGeometry x="540" y="1420" width="230" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- Production arrows -->
+        <mxCell id="epr0" edge="1" source="split" target="pr_start" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="epr0l" value="PRODUCTION" style="edgeLabel;html=1;fontSize=11;fontStyle=1;fontColor=#4E342E;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="epr0">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="epr1" edge="1" source="pr_start" target="pr1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="epr2" edge="1" source="pr1" target="pr2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="epr3" edge="1" source="pr2" target="pr3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="epr4" edge="1" source="pr2" target="pr_stock_out" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=2;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="epr5" edge="1" source="pr3" target="pr4" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="epr6" edge="1" source="pr4" target="pr_stock_in" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=2;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="epr7" edge="1" source="pr4" target="pr_done" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PHASE 3C: INTERNAL USE (Dark Teal) — Right     -->
+        <!-- ============================================== -->
+        <mxCell id="lane5" value="PHASE 3C: INTERNAL USE (INTERNAL items)" style="shape=mxgraph.flowchart.annotation_1;align=left;labelPosition=right;fontSize=13;fontStyle=1;fontColor=#004D40;fillColor=none;strokeColor=#00695C;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="930" y="870" width="30" height="530" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ir_start" value="Internal&lt;br&gt;Need" style="shape=mxgraph.flowchart.start_2;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#004D40;fontSize=11;fontStyle=1;fontColor=#004D40;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="880" width="110" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ir1" value="&lt;b&gt;Create Internal Requisition&lt;/b&gt;&lt;br&gt;Select department, add INTERNAL&lt;br&gt;product lines with quantities.&lt;br&gt;Auto-generate REQ number." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00695C;fontColor=#FFF;strokeColor=#004D40;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="970" y="960" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ir_dec" value="Approved?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#004D40;fontSize=11;fontStyle=1;fontColor=#004D40;" vertex="1" parent="1">
+          <mxGeometry x="1035" y="1070" width="100" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ir_rej" value="Rejected" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#004D40;fontSize=10;fontColor=#004D40;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="1078" width="80" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ir2" value="&lt;b&gt;Issue Stock&lt;/b&gt;&lt;br&gt;Dispense items from warehouse.&lt;br&gt;Update qty_issued per line." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00695C;fontColor=#FFF;strokeColor=#004D40;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="1160" width="210" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ir_stock" value="INTERNAL_ISSUE&lt;br&gt;(−on hand)" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=10;fontStyle=1;fontColor=#2E7D32;size=12;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="1168" width="120" height="48" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ir_done" value="&lt;b&gt;REQUISITION&lt;br&gt;COMPLETE&lt;/b&gt;" style="shape=doubleRectangle;whiteSpace=wrap;html=1;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=12;fontStyle=1;rounded=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="1260" width="160" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Internal arrows -->
+        <mxCell id="eir0" edge="1" source="split" target="ir_start" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eir0l" value="INTERNAL" style="edgeLabel;html=1;fontSize=11;fontStyle=1;fontColor=#004D40;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="eir0">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="eir1" edge="1" source="ir_start" target="ir1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eir2" edge="1" source="ir1" target="ir_dec" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eir3" edge="1" source="ir_dec" target="ir_rej" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=1;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eir3l" value="No" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#C62828;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="eir3">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="eir4" edge="1" source="ir_dec" target="ir2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eir4l" value="Yes" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#2E7D32;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="eir4">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="eir5" edge="1" source="ir2" target="ir_stock" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1.5;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eir6" edge="1" source="ir2" target="ir_done" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- STOCK IMPACT ARROWS back to Stock DB           -->
+        <!-- ============================================== -->
+        <mxCell id="estk1" edge="1" source="s_stock1" target="stockdb" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="430" y="1172" /><mxPoint x="430" y="610" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="estk2" edge="1" source="s_stock2" target="stockdb" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="440" y="1262" /><mxPoint x="440" y="620" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="estk3" edge="1" source="pr_stock_out" target="stockdb" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="920" y="1108" /><mxPoint x="920" y="610" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="estk4" edge="1" source="pr_stock_in" target="stockdb" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="930" y="1296" /><mxPoint x="930" y="620" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="estk5" edge="1" source="ir_stock" target="stockdb" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1360" y="1192" /><mxPoint x="1360" y="600" /><mxPoint x="940" y="600" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PHASE 4: REPORTS & DASHBOARDS (Indigo)        -->
+        <!-- ============================================== -->
+        <mxCell id="lane6" value="PHASE 4: REPORTS &amp; DASHBOARDS (Cross-cutting)" style="shape=mxgraph.flowchart.annotation_1;align=left;labelPosition=right;fontSize=13;fontStyle=1;fontColor=#283593;fillColor=none;strokeColor=#3F51B5;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1680" width="30" height="350" as="geometry" />
+        </mxCell>
+
+        <!-- Reports section label -->
+        <mxCell id="rpt_title" value="All transactions from Sales, Production, Internal, Purchasing and Financial flows feed into Reports &amp; Dashboards" style="text;html=1;fontSize=12;fontStyle=2;align=center;fillColor=#E8EAF6;strokeColor=#3F51B5;rounded=1;fontColor=#1A237E;" vertex="1" parent="1">
+          <mxGeometry x="200" y="1690" width="700" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Report Template -->
+        <mxCell id="rpt1" value="&lt;b&gt;Report Templates&lt;/b&gt;&lt;br&gt;System &amp; custom reports:&lt;br&gt;Stock, Sales, Purchasing,&lt;br&gt;Financial, Production,&lt;br&gt;Internal, HR categories" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1740" width="200" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Report Scheduling -->
+        <mxCell id="rpt2" value="&lt;b&gt;Report Scheduling&lt;/b&gt;&lt;br&gt;Daily / Weekly / Monthly&lt;br&gt;Auto-generate &amp; deliver&lt;br&gt;via Email / Dashboard / File" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=11;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="1740" width="200" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Output formats -->
+        <mxCell id="rpt3" value="&lt;b&gt;Output Formats&lt;/b&gt;&lt;br&gt;TABLE / CHART / PDF&lt;br&gt;CSV / EXCEL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7986CB;fontColor=#FFF;strokeColor=#283593;fontSize=11;arcSize=20;" vertex="1" parent="1">
+          <mxGeometry x="320" y="1870" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Dashboards -->
+        <mxCell id="dash1" value="&lt;b&gt;5 Dashboards&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=13;fontStyle=1;arcSize=20;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1740" width="160" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Dashboard boxes -->
+        <mxCell id="dash_exec" value="&lt;b&gt;Executive&lt;br&gt;Overview&lt;/b&gt;&lt;br&gt;Revenue, Outstanding,&lt;br&gt;Stock Value, Debtors" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5C6BC0;fontColor=#FFF;strokeColor=#283593;fontSize=10;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1800" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_stock" value="&lt;b&gt;Stock Manager&lt;/b&gt;&lt;br&gt;On Hand, Reorder,&lt;br&gt;Movements, Slow Stock" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5C6BC0;fontColor=#FFF;strokeColor=#283593;fontSize=10;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="1800" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_sales" value="&lt;b&gt;Sales Manager&lt;/b&gt;&lt;br&gt;Quotes, Orders,&lt;br&gt;Conversion Rate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5C6BC0;fontColor=#FFF;strokeColor=#283593;fontSize=10;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="1800" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_prod" value="&lt;b&gt;Production&lt;br&gt;Manager&lt;/b&gt;&lt;br&gt;Orders, Waste,&lt;br&gt;Material Cost" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5C6BC0;fontColor=#FFF;strokeColor=#283593;fontSize=10;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1900" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dash_fin" value="&lt;b&gt;Finance&lt;/b&gt;&lt;br&gt;Revenue, Payments,&lt;br&gt;Aged Debtors, VAT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5C6BC0;fontColor=#FFF;strokeColor=#283593;fontSize=10;arcSize=15;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="1900" width="140" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Widget types callout -->
+        <mxCell id="widg_types" value="&lt;b&gt;Widget Types:&lt;/b&gt;&lt;br&gt;KPI Card | Bar Chart&lt;br&gt;Line Chart | Pie Chart&lt;br&gt;Table | Gauge" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C5CAE9;fontColor=#1A237E;strokeColor=#3F51B5;fontSize=10;arcSize=15;" vertex="1" parent="1">
+          <mxGeometry x="880" y="1900" width="140" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Report arrows -->
+        <mxCell id="er_1" edge="1" source="rpt1" target="rpt2" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=1.5;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_2" edge="1" source="rpt2" target="rpt3" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=1.5;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_3" edge="1" source="rpt1" target="dash1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=2;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_4" edge="1" source="dash1" target="dash_exec" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=1;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_5" edge="1" source="dash1" target="dash_stock" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=1;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_6" edge="1" source="dash1" target="dash_sales" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=1;endArrow=blockThin;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows from complete boxes to reports (dashed - data feeds) -->
+        <mxCell id="efeed1" edge="1" source="s_done" target="rpt1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#3F51B5;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="195" y="1650" /><mxPoint x="180" y="1650" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="efeed1l" value="data feed" style="edgeLabel;html=1;fontSize=9;fontColor=#3F51B5;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="efeed1">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="efeed2" edge="1" source="pr_done" target="rpt1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#3F51B5;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="655" y="1650" /><mxPoint x="180" y="1650" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="efeed3" edge="1" source="ir_done" target="rpt1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#3F51B5;strokeWidth=1;endArrow=blockThin;endFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1085" y="1650" /><mxPoint x="180" y="1650" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

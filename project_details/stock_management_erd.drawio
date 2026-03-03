@@ -1,0 +1,467 @@
+<mxfile host="app.diagrams.net" modified="2026-02-27" agent="Cascade" version="24.0.0" type="device">
+  <diagram id="erd-v2" name="Stock Management ERD v2 — Product Inheritance">
+    <mxGraphModel dx="4000" dy="3200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4000" pageHeight="3200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- TITLE -->
+        <mxCell id="title" value="Stock Management ERD v2 — Product Inheritance (Sales / Production / Internal)" style="text;html=1;fontSize=22;fontStyle=1;align=center;fillColor=none;strokeColor=none;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="400" y="-20" width="900" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- LEGEND -->
+        <mxCell id="legbox" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="25" width="900" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="Master Data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2196F3;fontColor=#FFF;strokeColor=#1565C0;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="33" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="Product Inheritance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00695C;fontColor=#FFF;strokeColor=#004D40;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="33" width="130" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" value="HR / Support" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00BCD4;fontColor=#FFF;strokeColor=#00838F;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="33" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" value="Stock / Inventory" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="33" width="110" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" value="Purchasing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF9800;fontColor=#FFF;strokeColor=#E65100;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="33" width="90" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="l6" value="Sales Flow" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="33" width="90" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="l7" value="Production" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#795548;fontColor=#FFF;strokeColor=#4E342E;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="710" y="33" width="90" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="l8" value="Financial" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#FFF;strokeColor=#6A1B9A;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="810" y="33" width="90" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- MASTER DATA (Blue)                             -->
+        <!-- ============================================== -->
+
+        <!-- tblProduct (BASE) -->
+        <mxCell id="n1" value="tblProduct (BASE)&#xa;─────────────────&#xa;PK  Id : Int&#xa;     Name : Charfield&#xa;     SKU : Charfield unique&#xa;     Description : TextField&#xa;     Product_type : Charfield&#xa;       (SALES / PRODUCTION / INTERNAL)&#xa;     Category : Charfield&#xa;     Unit_of_measure : Charfield&#xa;     Cost_price : Decimal(10,2)&#xa;     Type : Charfield&#xa;     Is_active : Boolean&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#2196F3;fontColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="100" width="240" height="270" as="geometry" />
+        </mxCell>
+
+        <!-- tblCustomer -->
+        <mxCell id="n2" value="tblCustomer&#xa;──────────────&#xa;PK  Id : Int&#xa;     Name : Charfield&#xa;     Surname : Charfield&#xa;     Contact_person : Charfield&#xa;     Type : Charfield&#xa;     Id_number : Charfield&#xa;     Credit_limit : Decimal(12,2)&#xa;     Payment_terms : Int&#xa;     Phone1/Phone2 : Charfield&#xa;     Email : EmailField&#xa;     Vat/Tax_number : Charfield&#xa;     Notes : TextField&#xa;     Is_active : Boolean&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#2196F3;fontColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="100" width="230" height="310" as="geometry" />
+        </mxCell>
+
+        <!-- tblEmployee -->
+        <mxCell id="n3" value="tblEmployee&#xa;──────────────&#xa;PK  Id : Int&#xa;     Name : Charfield&#xa;     Surname : Charfield&#xa;     Employment_date : Date&#xa;     Id_number : Charfield&#xa;     Phone : Charfield&#xa;     Email : EmailField&#xa;     Active : Boolean&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#2196F3;fontColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="100" width="210" height="210" as="geometry" />
+        </mxCell>
+
+        <!-- tblSupplier -->
+        <mxCell id="n4" value="tblSupplier&#xa;──────────────&#xa;PK  Id : Int&#xa;     Name : Charfield&#xa;     Contact_person : Charfield&#xa;     Type : Charfield&#xa;     Reg/Vat/Tax_number : Charfield&#xa;     Phone1/Phone2 : Charfield&#xa;     Email : EmailField&#xa;     Payment_terms : Int&#xa;     Is_active : Boolean&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#2196F3;fontColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="100" width="230" height="230" as="geometry" />
+        </mxCell>
+
+        <!-- tblAddress -->
+        <mxCell id="n5" value="tblAddress&#xa;──────────────&#xa;PK  Id : Int&#xa;     Address_name : Charfield&#xa;     Address_type : Charfield&#xa;     Address_line1/2 : Charfield&#xa;     City/Province : Charfield&#xa;     Postal_code : Charfield&#xa;     Country : Charfield&#xa;FK  Cus_id : Int&#xa;FK  Sup_id : Int (null)&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#2196F3;fontColor=#FFFFFF;strokeColor=#1565C0;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="340" width="210" height="230" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PRODUCT INHERITANCE (Dark Teal #00695C)        -->
+        <!-- ============================================== -->
+
+        <!-- tblItem_Sales -->
+        <mxCell id="n_sales" value="tblItem_Sales&#xa;──────────────────&#xa;PK  Id : Int&#xa;FK  Product_id : Int (unique 1:1)&#xa;     Selling_price : Decimal(10,2)&#xa;     Discount : Decimal(5,2)&#xa;     Min_selling_price : Decimal(10,2)&#xa;     Margin_target_pct : Decimal(5,2)&#xa;     Is_quotable : Boolean" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00695C;fontColor=#FFFFFF;strokeColor=#004D40;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="430" y="420" width="250" height="180" as="geometry" />
+        </mxCell>
+
+        <!-- tblItem_Production -->
+        <mxCell id="n_prod" value="tblItem_Production&#xa;──────────────────&#xa;PK  Id : Int&#xa;FK  Product_id : Int (unique 1:1)&#xa;     Yield_quantity : Decimal(10,2)&#xa;     Batch_size : Int&#xa;     Production_time_min : Int&#xa;     Instructions : TextField" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00695C;fontColor=#FFFFFF;strokeColor=#004D40;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="420" width="240" height="160" as="geometry" />
+        </mxCell>
+
+        <!-- tblItem_Internal -->
+        <mxCell id="n_int" value="tblItem_Internal&#xa;──────────────────&#xa;PK  Id : Int&#xa;FK  Product_id : Int (unique 1:1)&#xa;     Department : Charfield&#xa;     Budget_code : Charfield&#xa;     Consumption_type : Charfield&#xa;     Max_monthly_usage : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00695C;fontColor=#FFFFFF;strokeColor=#004D40;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="420" width="240" height="160" as="geometry" />
+        </mxCell>
+
+        <!-- Inheritance arrows: Product → children -->
+        <mxCell id="ei1" edge="1" source="n1" target="n_sales" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2.5;endArrow=block;endFill=0;endSize=14;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei1l" value="SALES" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#004D40;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="ei1">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ei2" edge="1" source="n1" target="n_prod" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2.5;endArrow=block;endFill=0;endSize=14;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei2l" value="PRODUCTION" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#004D40;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="ei2">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ei3" edge="1" source="n1" target="n_int" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=2.5;endArrow=block;endFill=0;endSize=14;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei3l" value="INTERNAL" style="edgeLabel;html=1;fontSize=10;fontStyle=1;fontColor=#004D40;labelBackgroundColor=#FFF;" vertex="1" connectable="0" parent="ei3">
+          <mxGeometry relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- HR / SUPPORT (Teal #00BCD4)                    -->
+        <!-- ============================================== -->
+
+        <mxCell id="n6" value="tblEmp_Position&#xa;──────────────&#xa;PK  Id : Int&#xa;     Position : Charfield&#xa;     Active : Boolean&#xa;     Start/End_date : Date&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00BCD4;fontColor=#FFF;strokeColor=#00838F;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="450" width="180" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n7" value="tblEmp_Salary&#xa;──────────────&#xa;PK  Id : Int&#xa;     Salary : Decimal(12,2)&#xa;     Start/End_date : Date&#xa;     Active : Boolean&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00BCD4;fontColor=#FFF;strokeColor=#00838F;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="630" width="180" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n8" value="tblTax_Rate&#xa;──────────────&#xa;PK  Id : Int&#xa;     Tax_code : Charfield&#xa;     Description : Charfield&#xa;     Rate : Decimal(5,2)&#xa;     Effective_from/to : Date&#xa;     Is_active : Boolean" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00BCD4;fontColor=#FFF;strokeColor=#00838F;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="100" width="200" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n9" value="tblDocument_Sequence&#xa;──────────────&#xa;PK  Id : Int&#xa;     Document_type : Charfield&#xa;     Prefix : Charfield&#xa;     Current_number : Int&#xa;     Year : Int&#xa;     Format : Charfield" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00BCD4;fontColor=#FFF;strokeColor=#00838F;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="290" width="200" height="160" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- STOCK / INVENTORY (Green #4CAF50)              -->
+        <!-- ============================================== -->
+
+        <mxCell id="n10" value="tblWarehouse&#xa;──────────────&#xa;PK  Id : Int&#xa;     Name : Charfield&#xa;     Code : Charfield unique&#xa;     Address : Charfield&#xa;     City/Province : Charfield&#xa;     Is_active : Boolean&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="640" width="210" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n11" value="tblStock&#xa;──────────────&#xa;PK  Id : Int&#xa;     Qty_on_hand : Int&#xa;     Qty_reserved : Int&#xa;     Qty_available : Int (calc)&#xa;     Reorder_level : Int&#xa;     Reorder_qty : Int&#xa;     Bin_location : Charfield&#xa;FK  Product_id : Int (unique)&#xa;FK  Warehouse_id : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="640" width="220" height="210" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n12" value="tblStock_Movement&#xa;──────────────&#xa;PK  Id : Int&#xa;     Movement_type : Charfield&#xa;       RECEIPT / DISPATCH /&#xa;       ADJUSTMENT / RETURN /&#xa;       TRANSFER / PRODUCTION_IN /&#xa;       PRODUCTION_OUT / INTERNAL_ISSUE&#xa;     Quantity : Int&#xa;     Reference_type : Charfield&#xa;     Reference_id : Int&#xa;     Notes : TextField&#xa;     Movement_date : DateTime&#xa;FK  Product_id : Int&#xa;FK  Warehouse_id : Int&#xa;FK  Emp_id : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#4CAF50;fontColor=#FFF;strokeColor=#2E7D32;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="880" width="240" height="310" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PURCHASING (Orange #FF9800)                    -->
+        <!-- ============================================== -->
+
+        <mxCell id="n13" value="tblPurchase_Order&#xa;──────────────&#xa;PK  Id : Int&#xa;     PO_number : Charfield&#xa;     Date : Date&#xa;     Expected_delivery : Date&#xa;     Amount/Vat/Total : Decimal&#xa;     Status : Charfield&#xa;     Notes : TextField&#xa;FK  Sup_id : Int&#xa;FK  Emp_id : Int&#xa;FK  Warehouse_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FF9800;fontColor=#FFF;strokeColor=#E65100;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="500" width="220" height="250" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n14" value="tblPO_Detail&#xa;──────────────&#xa;PK  Id : Int&#xa;     Quantity : Int&#xa;     Unit_cost : Decimal(10,2)&#xa;     Discount : Decimal(5,2)&#xa;     Tax_amount : Decimal(10,2)&#xa;     Amount : Decimal(12,2)&#xa;     Qty_received : Int&#xa;     Qty_outstanding : Int&#xa;FK  PO_id : Int&#xa;FK  Product_id : Int&#xa;FK  Tax_rate_id : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FF9800;fontColor=#FFF;strokeColor=#E65100;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="500" width="210" height="250" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n15" value="tblGoods_Received_Note&#xa;──────────────&#xa;PK  Id : Int&#xa;     GRN_number : Charfield&#xa;     Received_date : Date&#xa;     Status : Charfield&#xa;     Notes : TextField&#xa;FK  PO_id : Int&#xa;FK  Sup_id : Int&#xa;FK  Warehouse_id : Int&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FF9800;fontColor=#FFF;strokeColor=#E65100;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="780" width="220" height="230" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n16" value="tblGRN_Detail&#xa;──────────────&#xa;PK  Id : Int&#xa;     Qty_received : Int&#xa;     Qty_rejected : Int&#xa;     Unit_cost : Decimal(10,2)&#xa;FK  GRN_id : Int&#xa;FK  Product_id : Int&#xa;FK  PO_detail_id : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#FF9800;fontColor=#FFF;strokeColor=#E65100;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="780" width="210" height="180" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- SALES FLOW (Red #F44336)                       -->
+        <!-- ============================================== -->
+
+        <mxCell id="n17" value="tblQuotation&#xa;──────────────&#xa;PK  Id : Int&#xa;     Quo_number : Charfield&#xa;     Date/Expiry_date : Date&#xa;     Amount/Vat/Total : Decimal&#xa;     Status : Charfield&#xa;     Notes : TextField&#xa;FK  Cus_id : Int&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="870" width="210" height="210" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n18" value="tblQuo_detail&#xa;──────────────&#xa;PK  Id : Int&#xa;     Quantity : Int&#xa;     Unit_price : Decimal(10,2)&#xa;     Discount : Decimal(5,2)&#xa;     Tax_amount : Decimal(10,2)&#xa;     Amount : Decimal(12,2)&#xa;FK  Product_id : Int&#xa;FK  Quo_id : Int&#xa;FK  Tax_rate_id : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="1110" width="210" height="210" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n19" value="tblOrder&#xa;──────────────&#xa;PK  Id : Int&#xa;     Ord_number : Charfield&#xa;     Date : Date&#xa;     Expected_delivery : Date&#xa;     Amount/Vat/Total : Decimal&#xa;     Status : Charfield&#xa;     Notes : TextField&#xa;FK  Cus_id : Int&#xa;FK  Quo_id : Int (null)&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1200" width="210" height="250" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n20" value="tblOrd_detail&#xa;──────────────&#xa;PK  Id : Int&#xa;     Qty_ordered : Int&#xa;     Unit_price : Decimal(10,2)&#xa;     Discount : Decimal(5,2)&#xa;     Tax_amount : Decimal(10,2)&#xa;     Amount : Decimal(12,2)&#xa;     Qty_delivered/outstanding : Int&#xa;FK  Ord_id : Int&#xa;FK  Product_id : Int&#xa;FK  Tax_rate_id : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1480" width="220" height="230" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n21" value="tblDelivery&#xa;──────────────&#xa;PK  Id : Int&#xa;     Del_number : Charfield&#xa;     Created/Delivery_date : Date&#xa;     Delivery_method : Charfield&#xa;     Tracking_number : Charfield&#xa;     Status : Charfield&#xa;     Notes : TextField&#xa;FK  Cus_id : Int&#xa;FK  Ord_id : Int&#xa;FK  Add_id : Int&#xa;FK  Driver_emp_id : Int (null)&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="1200" width="230" height="270" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n22" value="tblDel_detail&#xa;──────────────&#xa;PK  Id : Int&#xa;     Quantity : Int&#xa;     Unit_price : Decimal(10,2)&#xa;     Discount : Decimal(5,2)&#xa;     Tax_amount : Decimal(10,2)&#xa;     Amount : Decimal(12,2)&#xa;FK  Product_id : Int&#xa;FK  Del_id : Int&#xa;FK  Ord_detail_id : Int&#xa;FK  Tax_rate_id : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="1500" width="210" height="230" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n23" value="tblInvoice&#xa;──────────────&#xa;PK  Id : Int&#xa;     Inv_number : Charfield&#xa;     Date/Due_date : Date&#xa;     Status : Charfield&#xa;     Amount/Vat/Total : Decimal&#xa;     Paid_amount : Decimal&#xa;     Balance : Decimal&#xa;     Payment_terms : Int&#xa;     Notes : TextField&#xa;FK  Cus_id : Int&#xa;FK  Del_id : Int&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1200" width="220" height="290" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n24" value="tblInv_detail&#xa;──────────────&#xa;PK  Id : Int&#xa;     Quantity : Int&#xa;     Unit_price : Decimal(10,2)&#xa;     Discount : Decimal(5,2)&#xa;     Tax_amount : Decimal(10,2)&#xa;     Amount : Decimal(12,2)&#xa;FK  Inv_id : Int&#xa;FK  Product_id : Int&#xa;FK  Del_detail_id : Int&#xa;FK  Tax_rate_id : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F44336;fontColor=#FFF;strokeColor=#C62828;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1520" width="210" height="230" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- PRODUCTION (Brown #795548)                     -->
+        <!-- ============================================== -->
+
+        <mxCell id="n_bom" value="tblBill_of_Materials&#xa;──────────────&#xa;PK  Id : Int&#xa;FK  Production_product_id : Int&#xa;FK  Component_product_id : Int&#xa;     Quantity_required : Decimal(10,3)&#xa;     Unit_of_measure : Charfield&#xa;     Waste_factor_pct : Decimal(5,2)&#xa;     Is_active : Boolean&#xa;     Notes : TextField&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#795548;fontColor=#FFF;strokeColor=#4E342E;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="640" width="250" height="210" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_pord" value="tblProduction_Order&#xa;──────────────&#xa;PK  Id : Int&#xa;     Prod_order_number : Charfield&#xa;     Date : Date&#xa;     Planned_start/end : Date&#xa;     Actual_start/end : Date&#xa;     Qty_to_produce : Int&#xa;     Qty_produced : Int&#xa;     Status : Charfield&#xa;     Notes : TextField&#xa;FK  Product_id : Int&#xa;FK  Warehouse_id : Int&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#795548;fontColor=#FFF;strokeColor=#4E342E;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="880" width="240" height="290" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_pdet" value="tblProduction_Order_Detail&#xa;──────────────&#xa;PK  Id : Int&#xa;FK  Prod_order_id : Int&#xa;FK  Component_product_id : Int&#xa;FK  BOM_id : Int (null)&#xa;     Qty_required : Decimal(10,3)&#xa;     Qty_used : Decimal(10,3)&#xa;     Waste_quantity : Decimal(10,3)&#xa;     Unit_cost : Decimal(10,2)&#xa;     Amount : Decimal(12,2)&#xa;     Notes : TextField" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#795548;fontColor=#FFF;strokeColor=#4E342E;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="880" width="240" height="230" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- INTERNAL USE (Teal - reuse green variant)      -->
+        <!-- ============================================== -->
+
+        <mxCell id="n_req" value="tblInternal_Requisition&#xa;──────────────&#xa;PK  Id : Int&#xa;     Req_number : Charfield&#xa;     Date : Date&#xa;     Department : Charfield&#xa;     Status : Charfield&#xa;     Notes : TextField&#xa;FK  Requested_by : Int (Emp)&#xa;FK  Approved_by : Int (Emp, null)&#xa;FK  Warehouse_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00695C;fontColor=#FFF;strokeColor=#004D40;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="1140" width="240" height="230" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n_reqd" value="tblInternal_Req_Detail&#xa;──────────────&#xa;PK  Id : Int&#xa;FK  Requisition_id : Int&#xa;FK  Product_id : Int (INTERNAL)&#xa;     Quantity_requested : Int&#xa;     Quantity_issued : Int&#xa;     Notes : TextField" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#00695C;fontColor=#FFF;strokeColor=#004D40;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="1400" width="220" height="160" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- FINANCIAL / RETURNS (Purple #9C27B0)           -->
+        <!-- ============================================== -->
+
+        <mxCell id="n25" value="tblPayment&#xa;──────────────&#xa;PK  Id : Int&#xa;     Payment_number : Charfield&#xa;     Payment_date : Date&#xa;     Amount : Decimal(12,2)&#xa;     Payment_method : Charfield&#xa;     Reference : Charfield&#xa;     Status : Charfield&#xa;     Notes : TextField&#xa;FK  Inv_id : Int&#xa;FK  Cus_id : Int&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#9C27B0;fontColor=#FFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="1580" width="210" height="270" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n26" value="tblCredit_Note&#xa;──────────────&#xa;PK  Id : Int&#xa;     CN_number : Charfield&#xa;     Date : Date&#xa;     Amount : Decimal(12,2)&#xa;     Reason : TextField&#xa;     Status : Charfield&#xa;FK  Inv_id : Int&#xa;FK  Cus_id : Int&#xa;FK  Return_id : Int (null)&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#9C27B0;fontColor=#FFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="1580" width="210" height="250" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n27" value="tblReturn&#xa;──────────────&#xa;PK  Id : Int&#xa;     Ret_number : Charfield&#xa;     Return_date : Date&#xa;     Reason : TextField&#xa;     Status : Charfield&#xa;FK  Cus_id : Int&#xa;FK  Inv_id : Int (null)&#xa;FK  Del_id : Int (null)&#xa;FK  Emp_id : Int&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#9C27B0;fontColor=#FFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1540" y="1580" width="210" height="230" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n28" value="tblReturn_Detail&#xa;──────────────&#xa;PK  Id : Int&#xa;     Quantity : Int&#xa;     Unit_price : Decimal(10,2)&#xa;     Amount : Decimal(12,2)&#xa;     Reason : TextField&#xa;FK  Return_id : Int&#xa;FK  Product_id : Int&#xa;FK  Inv_detail_id : Int (null)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#9C27B0;fontColor=#FFF;strokeColor=#6A1B9A;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1540" y="1840" width="210" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- RELATIONSHIP EDGES                             -->
+        <!-- ============================================== -->
+
+        <!-- Customer → Address -->
+        <mxCell id="e1" edge="1" source="n2" target="n5" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Customer → Quotation -->
+        <mxCell id="e2" edge="1" source="n2" target="n17" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Customer → Order -->
+        <mxCell id="e3" edge="1" source="n2" target="n19" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Customer → Invoice -->
+        <mxCell id="e4" edge="1" source="n2" target="n23" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Employee → EmpPosition -->
+        <mxCell id="e5" edge="1" source="n3" target="n6" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#00838F;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Employee → EmpSalary -->
+        <mxCell id="e6" edge="1" source="n3" target="n7" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#00838F;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Supplier → PO -->
+        <mxCell id="e7" edge="1" source="n4" target="n13" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=2;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Supplier → Address -->
+        <mxCell id="e8" edge="1" source="n4" target="n5" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Product → Stock -->
+        <mxCell id="e9" edge="1" source="n1" target="n11" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=2;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Product → StockMovement -->
+        <mxCell id="e10" edge="1" source="n1" target="n12" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Warehouse → Stock -->
+        <mxCell id="e11" edge="1" source="n10" target="n11" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Warehouse → StockMovement -->
+        <mxCell id="e12" edge="1" source="n10" target="n12" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- PO → PO_Detail -->
+        <mxCell id="e13" edge="1" source="n13" target="n14" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- PO → GRN -->
+        <mxCell id="e14" edge="1" source="n13" target="n15" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- GRN → GRN_Detail -->
+        <mxCell id="e15" edge="1" source="n15" target="n16" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- PO_Detail → GRN_Detail -->
+        <mxCell id="e16" edge="1" source="n14" target="n16" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1;endArrow=ERmany;endSize=10;startArrow=ERone;startSize=10;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Quotation → Quo_detail -->
+        <mxCell id="e17" edge="1" source="n17" target="n18" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Quotation → Order -->
+        <mxCell id="e18" edge="1" source="n17" target="n19" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Order → Ord_detail -->
+        <mxCell id="e19" edge="1" source="n19" target="n20" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Order → Delivery -->
+        <mxCell id="e20" edge="1" source="n19" target="n21" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Delivery → Del_detail -->
+        <mxCell id="e21" edge="1" source="n21" target="n22" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Delivery → Invoice -->
+        <mxCell id="e22" edge="1" source="n21" target="n23" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=2;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Invoice → Inv_detail -->
+        <mxCell id="e23" edge="1" source="n23" target="n24" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Invoice → Payment -->
+        <mxCell id="e24" edge="1" source="n23" target="n25" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6A1B9A;strokeWidth=2;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Invoice → Credit_Note -->
+        <mxCell id="e25" edge="1" source="n23" target="n26" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6A1B9A;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Return → Return_Detail -->
+        <mxCell id="e26" edge="1" source="n27" target="n28" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6A1B9A;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Return → CreditNote -->
+        <mxCell id="e27" edge="1" source="n27" target="n26" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6A1B9A;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Ord_detail → Del_detail -->
+        <mxCell id="e28" edge="1" source="n20" target="n22" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Del_detail → Inv_detail -->
+        <mxCell id="e29" edge="1" source="n22" target="n24" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C62828;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Production relationships -->
+        <!-- Product(PROD) → BOM -->
+        <mxCell id="ep1" edge="1" source="n_prod" target="n_bom" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=2;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Product(PROD) → Production_Order -->
+        <mxCell id="ep2" edge="1" source="n_prod" target="n_pord" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=2;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Production_Order → Production_Order_Detail -->
+        <mxCell id="ep3" edge="1" source="n_pord" target="n_pdet" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- BOM → Production_Order_Detail -->
+        <mxCell id="ep4" edge="1" source="n_bom" target="n_pdet" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4E342E;strokeWidth=1;endArrow=ERmany;endSize=10;startArrow=ERone;startSize=10;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Internal relationships -->
+        <!-- Item_Internal → Requisition_Detail (via Product) -->
+        <mxCell id="eirq1" edge="1" source="n_int" target="n_req" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Requisition → Requisition_Detail -->
+        <mxCell id="eirq2" edge="1" source="n_req" target="n_reqd" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#004D40;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Product → detail tables (dashed for clarity) -->
+        <mxCell id="ed1" edge="1" source="n1" target="n18" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1;endArrow=ERmany;endSize=10;startArrow=ERone;startSize=10;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed2" edge="1" source="n1" target="n20" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1;endArrow=ERmany;endSize=10;startArrow=ERone;startSize=10;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed3" edge="1" source="n1" target="n22" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1;endArrow=ERmany;endSize=10;startArrow=ERone;startSize=10;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed4" edge="1" source="n1" target="n24" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1;endArrow=ERmany;endSize=10;startArrow=ERone;startSize=10;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed5" edge="1" source="n1" target="n14" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1;endArrow=ERmany;endSize=10;startArrow=ERone;startSize=10;dashed=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================== -->
+        <!-- REPORTING & DASHBOARDS (Indigo #3F51B5)       -->
+        <!-- ============================================== -->
+
+        <!-- Legend entry for Reporting -->
+        <mxCell id="l9" value="Reporting" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="33" width="90" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- tblReport_Template -->
+        <mxCell id="n_rpt" value="tblReport_Template&#xa;──────────────&#xa;PK  Id : Int&#xa;     Name : Charfield&#xa;     Description : TextField&#xa;     Report_category : Charfield&#xa;     Report_code : Charfield unique&#xa;     Query_definition : TextField&#xa;     Default_filters : TextField (JSON)&#xa;     Output_format : Charfield&#xa;     Is_system : Boolean&#xa;     Is_active : Boolean&#xa;     Sort_order : Int&#xa;FK  Created_by : Int (Emp)&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="1250" width="240" height="290" as="geometry" />
+        </mxCell>
+
+        <!-- tblReport_Schedule -->
+        <mxCell id="n_rps" value="tblReport_Schedule&#xa;──────────────&#xa;PK  Id : Int&#xa;FK  Report_id : Int&#xa;     Schedule_type : Charfield&#xa;     Day_of_week : Int (null)&#xa;     Day_of_month : Int (null)&#xa;     Time_of_day : TimeField&#xa;     Filters : TextField (JSON)&#xa;     Output_format : Charfield&#xa;     Delivery_method : Charfield&#xa;     Recipients : TextField&#xa;     Is_active : Boolean&#xa;     Last/Next_run_at : DateTime&#xa;FK  Created_by : Int (Emp)&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="1250" width="240" height="310" as="geometry" />
+        </mxCell>
+
+        <!-- tblDashboard -->
+        <mxCell id="n_dash" value="tblDashboard&#xa;──────────────&#xa;PK  Id : Int&#xa;     Name : Charfield&#xa;     Description : TextField&#xa;     Is_default : Boolean&#xa;     Is_active : Boolean&#xa;FK  Created_by : Int (Emp)&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="1250" width="210" height="180" as="geometry" />
+        </mxCell>
+
+        <!-- tblDashboard_Widget -->
+        <mxCell id="n_widg" value="tblDashboard_Widget&#xa;──────────────&#xa;PK  Id : Int&#xa;     Name : Charfield&#xa;     Widget_type : Charfield&#xa;       KPI_CARD / BAR_CHART /&#xa;       LINE_CHART / PIE_CHART /&#xa;       TABLE / GAUGE&#xa;     Data_source : Charfield&#xa;     Filters : TextField (JSON)&#xa;     Refresh_interval : Int&#xa;     Size : Charfield&#xa;     Sort_order : Int&#xa;     Is_active : Boolean&#xa;     Audit fields" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="810" y="1250" width="220" height="290" as="geometry" />
+        </mxCell>
+
+        <!-- tblDashboard_Widget_Link -->
+        <mxCell id="n_dwl" value="tblDashboard_Widget_Link&#xa;──────────────&#xa;PK  Id : Int&#xa;FK  Dashboard_id : Int&#xa;FK  Widget_id : Int&#xa;     Position_x : Int&#xa;     Position_y : Int&#xa;     Sort_order : Int" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#3F51B5;fontColor=#FFF;strokeColor=#283593;fontSize=11;align=left;spacingLeft=8;spacingTop=4;verticalAlign=top;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="1480" width="220" height="160" as="geometry" />
+        </mxCell>
+
+        <!-- Reporting relationship edges -->
+        <!-- Report_Template → Report_Schedule -->
+        <mxCell id="er1" edge="1" source="n_rpt" target="n_rps" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Dashboard → Dashboard_Widget_Link -->
+        <mxCell id="er2" edge="1" source="n_dash" target="n_dwl" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Widget → Dashboard_Widget_Link -->
+        <mxCell id="er3" edge="1" source="n_widg" target="n_dwl" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#283593;strokeWidth=1.5;endArrow=ERmany;endSize=12;startArrow=ERone;startSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
